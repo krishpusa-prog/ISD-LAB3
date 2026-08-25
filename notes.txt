@@ -1,0 +1,4 @@
+pgrep task (to get the pid)
+kill -SIGSTOP pid (to immediately terminate the command)
+kill -SIGCONT pid (to continue the command)
+kill -SIGTERM pid (to gracefully terminate the command)

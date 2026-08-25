@@ -1,0 +1,13 @@
+{
+  "name": "songs-app",
+  "version": "1.0.0",
+  "description": "Terminal mp3 player with arrow-key navigation, pause/resume, and a live progress bar",
+  "main": "player.js",
+  "scripts": {
+    "start": "node player.js"
+  },
+  "dependencies": {
+    "audio": "^1.0.0",
+    "play-sound": "^1.1.6"
+  }
+}
